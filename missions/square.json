@@ -1,0 +1,7 @@
+{
+  "pattern": "circle",
+  "altitude": 4,
+  "radius": 3,
+  "points": 18,
+  "speed": "slow"
+}

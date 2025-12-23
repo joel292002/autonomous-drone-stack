@@ -1,0 +1,2 @@
+[console_scripts]
+offboard_node = px4_offboard_control.offboard_node:main

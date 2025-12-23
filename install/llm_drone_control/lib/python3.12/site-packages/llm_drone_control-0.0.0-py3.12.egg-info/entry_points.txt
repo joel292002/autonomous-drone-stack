@@ -1,0 +1,2 @@
+[console_scripts]
+command_node = llm_drone_control.command_node:main

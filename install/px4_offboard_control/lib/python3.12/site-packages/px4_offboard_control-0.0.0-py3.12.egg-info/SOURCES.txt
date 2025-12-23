@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/px4_offboard_control/px4_offboard_control.egg-info/PKG-INFO
+../../build/px4_offboard_control/px4_offboard_control.egg-info/SOURCES.txt
+../../build/px4_offboard_control/px4_offboard_control.egg-info/dependency_links.txt
+../../build/px4_offboard_control/px4_offboard_control.egg-info/entry_points.txt
+../../build/px4_offboard_control/px4_offboard_control.egg-info/requires.txt
+../../build/px4_offboard_control/px4_offboard_control.egg-info/top_level.txt
+../../build/px4_offboard_control/px4_offboard_control.egg-info/zip-safe
+px4_offboard_control/__init__.py
+px4_offboard_control/offboard_node.py
+resource/px4_offboard_control
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
